@@ -42,12 +42,12 @@ At Microsoft I build production GenAI for Outlook: agent orchestration, retrieva
 
 ## Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [What judge fidelity measures &lpar;and what it doesn&#39;t&rpar;](https://ahmedsebit.github.io/journal/what-judge-fidelity-measures/)
+<!-- BLOG-POST-LIST:START -->
+- [What judge fidelity measures (and what it doesn't)](https://ahmedsebit.github.io/journal/what-judge-fidelity-measures/)
 - [Why predict edits instead of scoring drafts](https://ahmedsebit.github.io/journal/why-predict-edits/)
-- [AI Safety &amp; Robustness: safety checks that actually run](https://ahmedsebit.github.io/research/ai-safety/)
+- [AI Safety & Robustness: safety checks that actually run](https://ahmedsebit.github.io/research/ai-safety/)
 - [LLM Evaluation: how should judges be designed, composed, and trusted?](https://ahmedsebit.github.io/research/llm-evaluation/)
-- [Personalised AI Systems: serving the user as they are now](https://ahmedsebit.github.io/research/personalised-ai/)
-<!-- BLOG-POST-LIST:END -->
+- [Personalised AI Systems: serving the user as they are now](https://ahmedsebit.github.io/research/personalised-ai/)<!-- BLOG-POST-LIST:END -->
 
 <sub>Updated daily from [my site's feed](https://ahmedsebit.github.io/feed.xml).</sub>
 
