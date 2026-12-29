@@ -15,7 +15,7 @@
   <a href="mailto:ahmedamedy@gmail.com"><img src="https://img.shields.io/badge/Email-ahmedamedy%40gmail.com-0d1b36?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-At Microsoft I build production GenAI for Outlook: agent orchestration, retrieval-grounded generation, safety review, and multi-judge LLM evaluation. Before that, 5+ years of backend engineering at Safaricom, Lori Systems, BRCK and Open Gazettes. I care about AI systems whose quality and safety are **measured, not assumed**.
+From 2022 to 2026 I built production GenAI for Outlook at Microsoft: agent orchestration, retrieval-grounded generation, safety review, and multi-judge LLM evaluation. Before that, 5+ years of backend engineering at Safaricom, Lori Systems, BRCK and Open Gazettes. I care about AI systems whose quality and safety are **measured, not assumed**.
 
 ## Now
 
@@ -56,7 +56,7 @@ At Microsoft I build production GenAI for Outlook: agent orchestration, retrieva
 
 | | Role | |
 |---|---|---|
-| **Microsoft** | Software Engineer: production GenAI for Outlook | 2022 – present |
+| **Microsoft** | Software Engineer: production GenAI for Outlook | 2022 – 2026 |
 | **Lori Systems** | Software Engineer, Cargo Platform | 2020 – 2022 |
 | **BRCK** | Backend Engineer, Moja Business | 2019 – 2020 |
 | **Safaricom** | Backend Engineer, MySafaricom microservices | 2018 – 2019 |
