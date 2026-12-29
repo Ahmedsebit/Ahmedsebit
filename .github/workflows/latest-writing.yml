@@ -18,5 +18,7 @@ jobs:
         with:
           feed_list: "https://ahmedsebit.github.io/feed.xml"
           max_post_count: 5
-          template: "- [$title]($url)$newline"
+          # Start each item on a new line so the first one isn't glued to the START comment.
+          template: "$newline- [$title]($url)"
+          disable_html_encoding: true
           commit_message: "Update latest writing"
