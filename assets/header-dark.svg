@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Ahmed Yusuf Sebit</title>
+  <desc id="d">Senior Applied Researcher and GenAI Engineer. LLM evaluation, agents, retrieval and AI safety.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1200" height="300" rx="14"/></clipPath>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#263f6b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d1b36" stop-opacity="1"/>
+      <stop offset=".55" stop-color="#0d1b36" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0d1b36" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+  <rect width="1200" height="300" rx="14" fill="#0d1b36"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)" opacity=".55"/>
+  <rect width="1200" height="300" rx="14" fill="url(#fade)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#8cc4ff"/>
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="78" font-size="30" font-weight="700" fill="#eef3fb" letter-spacing="-1">AS<tspan fill="#8cc4ff">.</tspan></text>
+    <text x="64" y="152" font-size="52" font-weight="700" fill="#eef3fb" letter-spacing="-1.5">Ahmed Yusuf Sebit</text>
+    <text x="64" y="198" font-size="26" font-weight="600" fill="#8cc4ff">Senior Applied Researcher &amp; GenAI Engineer</text>
+    <text x="64" y="244" font-size="18" fill="#aebcd4">LLM evaluation · Agents · Retrieval &amp; ranking · AI safety · Nairobi, open to relocation or remote</text>
+  </g>
+  <g fill="none" stroke="#8cc4ff" stroke-opacity=".55">
+    <ellipse cx="1030" cy="150" rx="120" ry="58" transform="rotate(-24 1030 150)"/>
+    <ellipse cx="1030" cy="150" rx="96" ry="96" stroke-dasharray="4 6" stroke-opacity=".35"/>
+    <ellipse cx="1030" cy="150" rx="136" ry="42" transform="rotate(42 1030 150)" stroke-opacity=".35"/>
+  </g>
+  <circle cx="1030" cy="150" r="40" fill="#071129" stroke="#263f6b"/>
+  <text x="1030" y="162" text-anchor="middle" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="32" font-weight="700" fill="#eef3fb" letter-spacing="-2">AS</text>
+  <circle cx="948" cy="94" r="5" fill="#8cc4ff"/>
+  <circle cx="1118" cy="206" r="5" fill="#8cc4ff"/>
+  <circle cx="1140" cy="118" r="3" fill="#8cc4ff"/>
+  </g>
+</svg>

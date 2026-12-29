@@ -1,0 +1,22 @@
+name: Latest writing
+
+# Refreshes the "Latest writing" list in README.md from https://ahmedsebit.github.io/feed.xml
+on:
+  schedule:
+    - cron: "0 6 * * *"   # daily, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://ahmedsebit.github.io/feed.xml"
+          max_post_count: 5
+          template: "- [$title]($url)$newline"
+          commit_message: "Update latest writing"
