@@ -19,7 +19,8 @@ From 2022 to 2026 I built production GenAI for Outlook at Microsoft: agent orche
 
 ## Now
 
-- 🔬 Finishing the human audits for my [Personal Search Agent Lab](https://github.com/Ahmedsebit/personal_search_agent_lab), so the judge and silver-label experiments can be validated
+- 📄 Just published three working papers from my [Personal Search Agent Lab](https://github.com/Ahmedsebit/personal_search_agent_lab), with all code and evidence archived on Zenodo ([doi:10.5281/zenodo.25783496](https://doi.org/10.5281/zenodo.25783496))
+- 🔬 Next: blind human audits of the benchmark's machine-made labels, and an independent paraphrase set written by people
 - ✍️ Writing up a judge-based study of personalised relevance in email drafting
 - 🧭 Designing E012, a preregistered study of proactive search: what to surface before someone asks
 
@@ -27,7 +28,10 @@ From 2022 to 2026 I built production GenAI for Outlook at Microsoft: agent orche
 
 **Research**
 - 📄 **[Cost-Efficient LLM-as-a-Judge](https://ahmedsebit.github.io/engineering/cost-efficient-judge/)**: predicts section-level user edits instead of scoring drafts. **83%** agreement with real edits, **82%** fewer tokens, at most **3** LLM calls per evaluation. *First author, MSJAR Vol. 23.*
-- 🔬 **[Personal Search Agent Lab](https://github.com/Ahmedsebit/personal_search_agent_lab)**: 11 preregistered retrieval experiments with gates frozen before results. Hybrid retrieval lifted paraphrased queries **0.244 → 0.624** NDCG@10 but regressed canonical ones, so it wasn't adopted.
+- 🔬 **[Personal Search Agent Lab](https://github.com/Ahmedsebit/personal_search_agent_lab)**: 9 preregistered retrieval experiments with pass marks frozen before results, and three working papers ([![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25783496.svg)](https://doi.org/10.5281/zenodo.25783496)):
+  - **[Gates Before Results](https://ahmedsebit.github.io/research/gates-before-results/)**: an engine, not the author, decides whether a change is adopted. Most stages raised the average; none after the baseline was adopted.
+  - **[A Synthetic Personal-Search Benchmark That Publishes Its Own Audit](https://ahmedsebit.github.io/research/synthetic-benchmark-audit/)**: what the benchmark can't measure, and why machine-made labels failed before human review.
+  - **[Paraphrase Twins](https://ahmedsebit.github.io/research/paraphrase-twins/)**: dense retrieval cut the wording gap **0.664 → 0.157**, but every neural stage lowered the wording that already worked.
 - 📊 *Fair and Diverse Top-k Ranking under Exact Exposure Constraints*: co-author, MSJAR 2026.
 
 **Production (Microsoft)**
